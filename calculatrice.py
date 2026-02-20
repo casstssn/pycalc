@@ -21,8 +21,8 @@ v3 = float(sys.argv[3])
 # print(f"{v1} {v2 v3", end="")
 if v2 == "+":
     res = v1 + v3
-# elif v2 == "*":
-#     res = v1 * v3
+elif v2 == "*":
+    res = v1 * v3
 # elif v2 == "//":
 #     res = v1 // v3
 # elif v2 == "/":
