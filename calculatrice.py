@@ -23,10 +23,8 @@ if v2 == "+":
     res = v1 + v3
 elif v2 == "*":
     res = v1 * v3
-# elif v2 == "//":
-#     res = v1 // v3
-# elif v2 == "/":
-#     res = v1 / v3
+elif v2 == "/":
+    res = v1 / v3
 # elif v2 == "-":
 #     res = v1 - v3
 print(res)
